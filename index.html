@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en" data-theme="editorial">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      try {
+        var saved = localStorage.getItem("poc-theme");
+        if (["editorial", "terminal", "riso", "nocturne"].includes(saved)) {
+          document.documentElement.dataset.theme = saved;
+        }
+      } catch (_) {}
+    </script>
+    <title>Will Squires — Theme POC</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
