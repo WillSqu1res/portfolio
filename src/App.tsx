@@ -58,7 +58,8 @@ const HOBBIES = [
   "Boldering",
   "Gaming",
   "Homelabbing",
-  "Gym workouts"
+  "Gym workouts",
+  "Walks/Hikes"
 ];
 
 const TICKER =
@@ -179,14 +180,6 @@ export default function App() {
                 <li key={skill}>{skill}</li>
               ))}
             </ul>
-            <div className="links">
-              <a href="https://github.com/WillSqu1res" target="_blank" rel="noreferrer">
-                GitHub profile
-              </a>
-              <a href="#" title="Placeholder link">
-                Curriculum Vitae
-              </a>
-            </div>
             <h2 className="header-margin">Hobbies</h2>
             <ul className="tags" aria-label="Hobbies">
               {HOBBIES.map((hobby) => (
@@ -196,13 +189,19 @@ export default function App() {
           </div>
           <div id="connect">
             <p className="kicker">02 — Connect</p>
-            <h2>Connect with me</h2>
+            <h2>Links + Connections</h2>
             <p>Feel free to reach out if you want a chat.</p>
             <div className="links">
               <a href="https://www.linkedin.com/in/williamsquires" target="_blank" rel="noreferrer">
                 LinkedIn
               </a>
               <a href="mailto:hello@wsquires.dev">eMail</a>
+              <a href="https://github.com/WillSqu1res" target="_blank" rel="noreferrer">
+                GitHub
+              </a>
+              <a download="WillSquires_CV.docx" href="/WillSquires_CV.docx" title="Download CV (DOCX)">
+                Curriculum Vitae
+              </a>
             </div>
           </div>
         </section>
@@ -233,7 +232,7 @@ export default function App() {
               I'm looking for a position in which I can push for innovation both within my team and to the wider enterprise,
             </p>
             <p>Somewhere where I'm a little out of my comfort zone to push me to learn and grow.</p>
-            <p><strong>Happy to relocate internationally</strong><span className="dim">, languages will be the only barrier</span></p>
+            <p><strong>Happy to relocate internationally</strong><span className="dim">, languages will be the primary barrier</span></p>
           </Card>
           <Card id="projects" num="05" kicker="Projects" title="Self-hosting">
             <p>
@@ -242,7 +241,7 @@ export default function App() {
             </p>
             <p><span className="dim">And, of course all the things that come with maintaining multiple devices with internet exposure</span></p>
           </Card>
-          <Card id="travels" num="06" kicker="Travels" title="Travels">
+          <Card id="travels" num="06" kicker="Travels" title="Recent Travels">
             <span className="dim">I have to mention, I caught the travel bug when travelling the west coast of Australia...</span>
             <p>
               <ul>
