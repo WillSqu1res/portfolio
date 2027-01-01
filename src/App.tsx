@@ -62,7 +62,7 @@ const HOBBIES = [
 ];
 
 const TICKER =
-  "Software engineer ✳ East Sussex ✳ Portfolio 2026 ✳ Four years experience ✳ Open to a chat ✳";
+  "Full-Stack Experience ✳ Innovator ✳ New joiner aide ✳ Four years experience ✳ Open to a chat ✳";
 
 type CardProps = {
   id: string;
@@ -167,7 +167,7 @@ export default function App() {
 
         <section className="split">
           <div id="about">
-            <p className="kicker">01.0 — About</p>
+            <p className="kicker">01 — About</p>
             <h2>About me</h2>
             <p>
               I'm a software engineer based in East Sussex, with over four years at American Express
@@ -187,7 +187,7 @@ export default function App() {
                 Curriculum Vitae
               </a>
             </div>
-            <p className="kicker kicker-margin">01.1 Hobbies</p>
+            <h2 className="header-margin">Hobbies</h2>
             <ul className="tags" aria-label="Hobbies">
               {HOBBIES.map((hobby) => (
                 <li key={hobby}>{hobby}</li>
@@ -243,7 +243,7 @@ export default function App() {
             <p><span className="dim">And, of course all the things that come with maintaining multiple devices with internet exposure</span></p>
           </Card>
           <Card id="travels" num="06" kicker="Travels" title="Travels">
-            <span className="dim">I have to mention, I caught the travel but when travelling the west coast of Australia...</span>
+            <span className="dim">I have to mention, I caught the travel bug when travelling the west coast of Australia...</span>
             <p>
               <ul>
                 <li>Rome - Summer 2025</li>

@@ -220,9 +220,6 @@
     text-transform: uppercase;
     color: var(--accent);
   }
-  .kicker-margin {
-      margin-top: 1rem;
-  }
   h1 {
     margin: 0 0 clamp(18px, 3vh, 28px);
     font-family: var(--font-display);
@@ -370,6 +367,9 @@
     font-weight: var(--display-weight);
     letter-spacing: var(--display-tracking);
     line-height: 1.15;
+  }
+  .header-margin {
+    margin-top: 1rem;
   }
   p {
     margin: 0 0 12px;
